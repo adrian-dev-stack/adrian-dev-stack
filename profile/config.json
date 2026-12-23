@@ -1,0 +1,161 @@
+{
+  "username": "adrian-dev-stack",
+  "name": "ADRIAN",
+  "role": "BSIT Student · Full-Stack Web, 3D & AI Builder",
+  "location": "Bataan, Philippines",
+  "portfolio": "https://www.adriandeyn.me",
+  "timeZone": "Asia/Manila",
+  "theme": "github",
+  "stack": [
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Node.js",
+    "Python",
+    "MySQL",
+    "Supabase",
+    "Three.js"
+  ],
+  "languageFocus": {
+    "TypeScript": 36,
+    "JavaScript": 24,
+    "Kotlin": 16,
+    "Python": 10,
+    "CSS": 8,
+    "HTML": 6
+  },
+  "projects": [
+    {
+      "name": "KapstonePH",
+      "badge": "AI PLATFORM",
+      "logo": "kapstone.png",
+      "description": "AI-assisted thesis proposal generator, CHED CMO No. 25 catalog, and mock defense room for PH researchers.",
+      "role": "Full-Stack / AI Builder",
+      "stack": "Next.js, TypeScript, Gemini AI",
+      "status": "Live on Vercel",
+      "actions": [
+        {
+          "label": "GitHub (Private)",
+          "url": null
+        },
+        {
+          "label": "Live Demo",
+          "url": "https://capstone-title-gen-zeta.vercel.app/"
+        }
+      ]
+    },
+    {
+      "name": "My Room in 3D",
+      "badge": "WEBGL 3D",
+      "logo": "room-3d.png",
+      "description": "Interactive isometric 3D workstation built with Three.js, procedural textures, and GLB model export.",
+      "role": "Creative Frontend",
+      "stack": "Three.js, GSAP, Vite, JS",
+      "status": "Live · Public repo",
+      "actions": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/adrian-dev-stack/my-room-in-3d"
+        },
+        {
+          "label": "Live Demo",
+          "url": "https://my-room-in-3d-plum.vercel.app"
+        }
+      ]
+    },
+    {
+      "name": "PassStudio",
+      "badge": "FINTECH",
+      "logo": "passstudio.png",
+      "description": "Live visual studio for crafting custom Apple Wallet (.pkpass) and Google Pay passes with instant QR install.",
+      "role": "Full-Stack Developer",
+      "stack": "Next.js, TypeScript, Tailwind",
+      "status": "Live on Vercel",
+      "actions": [
+        {
+          "label": "GitHub (Private)",
+          "url": null
+        },
+        {
+          "label": "Live Demo",
+          "url": "https://pass-studio-puce.vercel.app/"
+        }
+      ]
+    },
+    {
+      "name": "Buhay Pinoy",
+      "badge": "ANDROID RPG",
+      "logo": "buhay-pinoy.png",
+      "description": "Taglish Filipino life simulator with monthly bills, PRC board exams, hustles, and Gemini AI life events.",
+      "role": "Android / AI Developer",
+      "stack": "Kotlin, Firebase, Gemini API",
+      "status": "Archived · Public repo",
+      "actions": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/adrian-dev-stack/buhay-pinoy"
+        },
+        {
+          "label": "Demo soon",
+          "url": null
+        }
+      ]
+    },
+    {
+      "name": "Campus Lost & Found",
+      "badge": "CAMPUS APP",
+      "logo": "lost-found.png",
+      "description": "Community lost-item board with category and location filtering plus claim reporting powered by Supabase.",
+      "role": "Full-Stack Developer",
+      "stack": "React, TypeScript, Supabase",
+      "status": "Live on Vercel",
+      "actions": [
+        {
+          "label": "GitHub (Private)",
+          "url": null
+        },
+        {
+          "label": "Live Demo",
+          "url": "https://lost-and-found-inky-theta.vercel.app/"
+        }
+      ]
+    },
+    {
+      "name": "Digital Bouquet",
+      "badge": "DESKTOP APP",
+      "logo": "digital-bouquet.png",
+      "description": "Floral catalog and order management desktop system built for Systems Analysis & Design at BHC.",
+      "role": "Solo Developer",
+      "stack": "VB.NET, SQL Server, WinForms",
+      "status": "Public repo · BHC SAD",
+      "actions": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/adrian-dev-stack/FLOWER_SYSTEM"
+        },
+        {
+          "label": "Demo soon",
+          "url": null
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/adrian-deyniel-asis-6671b4310/"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/deyniel26/"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://instagram.com/adrian.deyn"
+    },
+    {
+      "name": "Email",
+      "url": "mailto:adrianazis.asis123@gmail.com"
+    }
+  ]
+}

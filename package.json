@@ -1,0 +1,21 @@
+{
+  "name": "github-profile-readme",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "fetch": "node profile/src/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "check": "node --test profile/tests/*.test.mjs && node profile/check.mjs",
+    "preview": "node profile/preview.mjs"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "^5.2.5",
+    "@xmldom/xmldom": "^0.9.8",
+    "sharp": "^0.34.1",
+    "simple-icons": "^15.0.0",
+    "subset-font": "^2.5.0"
+  }
+}
