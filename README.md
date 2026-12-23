@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — 254b85b buhay-pinoy / main — feat: add initial project structure, audio manager, and game logic for Buhay Pinoy (13 Dec 2026 17:15 GMT+8). d6d345b buhay-pinoy / main — feat: implement main application activity, audio manager, and game engine components (13 Dec 2026 07:43 GMT+8). 49a45bf buhay-pinoy / main — feat: add core game engine, audio manager, and AI event repository (13 Dec 2026 07:19 GMT+8). 5c7ac15 buhay-pinoy / main — feat: add Pinoy life simulator core engines, models, and UI components (13 Dec 2026 07:01 GMT+8). 4883814 buhay-pinoy — feat: add core game engine, UI screens, and models for Buhay Pinoy (13 Dec 2026 06:11 GMT+8). fee4355 buhay-pinoy — Initial commit: Buhay Pinoy Android app (13 Dec 2026 05:19 GMT+8)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" src="profile/cards/about-light.svg" alt="Recent public commits — c56bdfc adrian-dev-stack / main — feat: add GitHub-themed animated SVG profile README generator (24 Dec 2026 07:40 GMT+8). 254b85b buhay-pinoy / main — feat: add initial project structure, audio manager, and game logic fo… (13 Dec 2026 17:15 GMT+8). d6d345b buhay-pinoy / main — feat: implement main application activity, audio manager, and game en… (13 Dec 2026 07:43 GMT+8). 49a45bf buhay-pinoy / main — feat: add core game engine, audio manager, and AI event repository (13 Dec 2026 07:19 GMT+8). 5c7ac15 buhay-pinoy / main — feat: add Pinoy life simulator core engines, models, and UI components (13 Dec 2026 07:01 GMT+8). 4883814 buhay-pinoy / main — feat: add core game engine, UI screens, and models for Buhay Pinoy (13 Dec 2026 06:11 GMT+8)"></picture>
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 597, PRs 8, Issues 1, Stars 0, Repos 6. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 591, PRs 8, Issues 1, Stars 0, Repos 6. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Estimated personal language focus — TypeScript 36%, JavaScript 24%, Kotlin 16%, Python 10%, CSS 8%, HTML 6%"></picture>
 </p>
 
