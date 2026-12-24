@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 591, PRs 8, Issues 1, Stars 0, Repos 6. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="Commits 592, PRs 8, Issues 1, Stars 0, Repos 6. Commits, PRs and issues cover the past year. Stars and repos cover public repositories."></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Estimated personal language focus — TypeScript 36%, JavaScript 24%, Kotlin 16%, Python 10%, CSS 8%, HTML 6%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 606 (Dec 21, 2025 – Dec 23, 2026). Current streak 7d (Dec 16 – Dec 22, 2026). Longest streak 10d (Oct 10 – Oct 19, 2026)"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" src="profile/cards/streak-light.svg" alt="Contributions 607 (Dec 21, 2025 – Dec 24, 2026). Current streak 1d (Dec 24, 2026). Longest streak 10d (Oct 10 – Oct 19, 2026)"></picture>
 </p>
 
 <p align="center">
